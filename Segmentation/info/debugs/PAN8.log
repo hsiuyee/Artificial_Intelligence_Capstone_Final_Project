@@ -2,3 +2,37 @@
   check_for_updates()
 /home/jimmywu/homework/AI_capstone/Final_project/.venv/lib/python3.9/site-packages/torch/cuda/__init__.py:174: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 11040). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:109.)
   return torch._C._cuda_getDeviceCount() > 0
+Total positive images: 156
+Total negative images: 0
+Selected 4 positive and 0 negative for k-shot
+Epoch [1/50] | Train Loss: 2.6002 | Val Loss: 1.2720 | Val Dice: 0.4916
+Best model updated and saved at info/models/PAN_8_shots.pth
+Epoch [2/50] | Train Loss: 2.4151 | Val Loss: 1.2669 | Val Dice: 0.5177
+Best model updated and saved at info/models/PAN_8_shots.pth
+Epoch [3/50] | Train Loss: 2.0895 | Val Loss: 1.2554 | Val Dice: 0.5363
+Best model updated and saved at info/models/PAN_8_shots.pth
+Epoch [4/50] | Train Loss: 1.8965 | Val Loss: 1.2589 | Val Dice: 0.5760
+Best model updated and saved at info/models/PAN_8_shots.pth
+Epoch [5/50] | Train Loss: 1.6086 | Val Loss: 1.2510 | Val Dice: 0.5794
+Best model updated and saved at info/models/PAN_8_shots.pth
+Epoch [6/50] | Train Loss: 1.5369 | Val Loss: 1.2418 | Val Dice: 0.5716
+Early stop counter: 1/10
+Epoch [7/50] | Train Loss: 1.4255 | Val Loss: 1.2442 | Val Dice: 0.5569
+Early stop counter: 2/10
+Epoch [8/50] | Train Loss: 1.3723 | Val Loss: 1.2397 | Val Dice: 0.5483
+Early stop counter: 3/10
+Epoch [9/50] | Train Loss: 1.1875 | Val Loss: 1.2267 | Val Dice: 0.5570
+Early stop counter: 4/10
+Epoch [10/50] | Train Loss: 1.2556 | Val Loss: 1.2345 | Val Dice: 0.5610
+Early stop counter: 5/10
+Epoch [11/50] | Train Loss: 1.1793 | Val Loss: 1.2301 | Val Dice: 0.5642
+Early stop counter: 6/10
+Epoch [12/50] | Train Loss: 1.1222 | Val Loss: 1.2353 | Val Dice: 0.5593
+Early stop counter: 7/10
+Epoch [13/50] | Train Loss: 1.1013 | Val Loss: 1.2417 | Val Dice: 0.5634
+Early stop counter: 8/10
+Epoch [14/50] | Train Loss: 0.9756 | Val Loss: 1.2433 | Val Dice: 0.5717
+Early stop counter: 9/10
+Epoch [15/50] | Train Loss: 1.0126 | Val Loss: 1.2534 | Val Dice: 0.5606
+Early stop counter: 10/10
+Early stopping triggered at epoch 15

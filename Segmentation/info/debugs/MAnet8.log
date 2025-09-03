@@ -2,3 +2,53 @@
   check_for_updates()
 /home/jimmywu/homework/AI_capstone/Final_project/.venv/lib/python3.9/site-packages/torch/cuda/__init__.py:174: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 11040). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:109.)
   return torch._C._cuda_getDeviceCount() > 0
+Total positive images: 156
+Total negative images: 0
+Selected 4 positive and 0 negative for k-shot
+Epoch [1/50] | Train Loss: 1.5856 | Val Loss: 1.2019 | Val Dice: 0.2898
+Best model updated and saved at info/models/MAnet_8_shots.pth
+Epoch [2/50] | Train Loss: 1.5119 | Val Loss: 1.1908 | Val Dice: 0.4405
+Best model updated and saved at info/models/MAnet_8_shots.pth
+Epoch [3/50] | Train Loss: 1.4354 | Val Loss: 1.1759 | Val Dice: 0.5057
+Best model updated and saved at info/models/MAnet_8_shots.pth
+Epoch [4/50] | Train Loss: 1.3147 | Val Loss: 1.1643 | Val Dice: 0.5507
+Best model updated and saved at info/models/MAnet_8_shots.pth
+Epoch [5/50] | Train Loss: 1.3272 | Val Loss: 1.1665 | Val Dice: 0.5709
+Best model updated and saved at info/models/MAnet_8_shots.pth
+Epoch [6/50] | Train Loss: 1.1255 | Val Loss: 1.1609 | Val Dice: 0.5954
+Best model updated and saved at info/models/MAnet_8_shots.pth
+Epoch [7/50] | Train Loss: 1.0176 | Val Loss: 1.1565 | Val Dice: 0.6097
+Best model updated and saved at info/models/MAnet_8_shots.pth
+Epoch [8/50] | Train Loss: 1.1281 | Val Loss: 1.1551 | Val Dice: 0.6151
+Best model updated and saved at info/models/MAnet_8_shots.pth
+Epoch [9/50] | Train Loss: 0.8882 | Val Loss: 1.1432 | Val Dice: 0.6264
+Best model updated and saved at info/models/MAnet_8_shots.pth
+Epoch [10/50] | Train Loss: 0.9928 | Val Loss: 1.1496 | Val Dice: 0.6210
+Early stop counter: 1/10
+Epoch [11/50] | Train Loss: 0.7846 | Val Loss: 1.1425 | Val Dice: 0.6254
+Early stop counter: 2/10
+Epoch [12/50] | Train Loss: 0.9879 | Val Loss: 1.1375 | Val Dice: 0.6340
+Best model updated and saved at info/models/MAnet_8_shots.pth
+Epoch [13/50] | Train Loss: 0.9032 | Val Loss: 1.1380 | Val Dice: 0.6360
+Best model updated and saved at info/models/MAnet_8_shots.pth
+Epoch [14/50] | Train Loss: 0.7308 | Val Loss: 1.1482 | Val Dice: 0.6251
+Early stop counter: 1/10
+Epoch [15/50] | Train Loss: 0.6695 | Val Loss: 1.1764 | Val Dice: 0.5997
+Early stop counter: 2/10
+Epoch [16/50] | Train Loss: 0.6273 | Val Loss: 1.1976 | Val Dice: 0.5791
+Early stop counter: 3/10
+Epoch [17/50] | Train Loss: 0.5910 | Val Loss: 1.2201 | Val Dice: 0.5609
+Early stop counter: 4/10
+Epoch [18/50] | Train Loss: 0.7139 | Val Loss: 1.2552 | Val Dice: 0.5297
+Early stop counter: 5/10
+Epoch [19/50] | Train Loss: 0.5532 | Val Loss: 1.2568 | Val Dice: 0.5280
+Early stop counter: 6/10
+Epoch [20/50] | Train Loss: 0.7890 | Val Loss: 1.2380 | Val Dice: 0.5524
+Early stop counter: 7/10
+Epoch [21/50] | Train Loss: 0.5235 | Val Loss: 1.2521 | Val Dice: 0.5390
+Early stop counter: 8/10
+Epoch [22/50] | Train Loss: 0.5506 | Val Loss: 1.2513 | Val Dice: 0.5384
+Early stop counter: 9/10
+Epoch [23/50] | Train Loss: 0.5202 | Val Loss: 1.2445 | Val Dice: 0.5445
+Early stop counter: 10/10
+Early stopping triggered at epoch 23

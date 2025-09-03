@@ -2,3 +2,106 @@
   check_for_updates()
 /home/jimmywu/homework/AI_capstone/Final_project/.venv/lib/python3.9/site-packages/torch/cuda/__init__.py:174: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 11040). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:109.)
   return torch._C._cuda_getDeviceCount() > 0
+Total positive images: 156
+Total negative images: 0
+Selected 4 positive and 0 negative for k-shot
+Epoch [1/50] | Train Loss: 1.6480 | Val Loss: 1.1888 | Val Dice: 0.3530
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [2/50] | Train Loss: 1.4268 | Val Loss: 1.1852 | Val Dice: 0.4664
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [3/50] | Train Loss: 1.3967 | Val Loss: 1.1862 | Val Dice: 0.3938
+Early stop counter: 1/10
+Epoch [4/50] | Train Loss: 1.2025 | Val Loss: 1.1883 | Val Dice: 0.2645
+Early stop counter: 2/10
+Epoch [5/50] | Train Loss: 1.1857 | Val Loss: 1.1895 | Val Dice: 0.2031
+Early stop counter: 3/10
+Epoch [6/50] | Train Loss: 1.1193 | Val Loss: 1.1893 | Val Dice: 0.2104
+Early stop counter: 4/10
+Epoch [7/50] | Train Loss: 1.1051 | Val Loss: 1.1883 | Val Dice: 0.2645
+Early stop counter: 5/10
+Epoch [8/50] | Train Loss: 1.0874 | Val Loss: 1.1871 | Val Dice: 0.3299
+Early stop counter: 6/10
+Epoch [9/50] | Train Loss: 1.1100 | Val Loss: 1.1858 | Val Dice: 0.3852
+Early stop counter: 7/10
+Epoch [10/50] | Train Loss: 1.0381 | Val Loss: 1.1840 | Val Dice: 0.4294
+Early stop counter: 8/10
+Epoch [11/50] | Train Loss: 1.0281 | Val Loss: 1.1823 | Val Dice: 0.4638
+Early stop counter: 9/10
+Epoch [12/50] | Train Loss: 1.0145 | Val Loss: 1.1800 | Val Dice: 0.4919
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [13/50] | Train Loss: 1.0003 | Val Loss: 1.1777 | Val Dice: 0.5149
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [14/50] | Train Loss: 0.9907 | Val Loss: 1.1750 | Val Dice: 0.5310
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [15/50] | Train Loss: 1.0079 | Val Loss: 1.1726 | Val Dice: 0.5441
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [16/50] | Train Loss: 1.0364 | Val Loss: 1.1699 | Val Dice: 0.5529
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [17/50] | Train Loss: 0.9668 | Val Loss: 1.1672 | Val Dice: 0.5624
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [18/50] | Train Loss: 0.9890 | Val Loss: 1.1652 | Val Dice: 0.5705
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [19/50] | Train Loss: 0.9510 | Val Loss: 1.1627 | Val Dice: 0.5778
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [20/50] | Train Loss: 1.0117 | Val Loss: 1.1606 | Val Dice: 0.5823
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [21/50] | Train Loss: 0.9575 | Val Loss: 1.1588 | Val Dice: 0.5868
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [22/50] | Train Loss: 0.9535 | Val Loss: 1.1574 | Val Dice: 0.5903
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [23/50] | Train Loss: 0.9801 | Val Loss: 1.1559 | Val Dice: 0.5962
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [24/50] | Train Loss: 0.9236 | Val Loss: 1.1549 | Val Dice: 0.6015
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [25/50] | Train Loss: 0.9560 | Val Loss: 1.1540 | Val Dice: 0.6068
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [26/50] | Train Loss: 0.9426 | Val Loss: 1.1522 | Val Dice: 0.6118
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [27/50] | Train Loss: 0.9336 | Val Loss: 1.1516 | Val Dice: 0.6160
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [28/50] | Train Loss: 0.9258 | Val Loss: 1.1514 | Val Dice: 0.6194
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [29/50] | Train Loss: 0.9153 | Val Loss: 1.1500 | Val Dice: 0.6212
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [30/50] | Train Loss: 0.9281 | Val Loss: 1.1492 | Val Dice: 0.6265
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [31/50] | Train Loss: 0.9087 | Val Loss: 1.1496 | Val Dice: 0.6294
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [32/50] | Train Loss: 0.9110 | Val Loss: 1.1490 | Val Dice: 0.6343
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [33/50] | Train Loss: 0.8905 | Val Loss: 1.1495 | Val Dice: 0.6368
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [34/50] | Train Loss: 0.8804 | Val Loss: 1.1503 | Val Dice: 0.6391
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [35/50] | Train Loss: 0.8526 | Val Loss: 1.1506 | Val Dice: 0.6429
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [36/50] | Train Loss: 0.8446 | Val Loss: 1.1466 | Val Dice: 0.6477
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [37/50] | Train Loss: 0.8392 | Val Loss: 1.1433 | Val Dice: 0.6520
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [38/50] | Train Loss: 0.8587 | Val Loss: 1.1433 | Val Dice: 0.6520
+Early stop counter: 1/10
+Epoch [39/50] | Train Loss: 0.8433 | Val Loss: 1.1434 | Val Dice: 0.6543
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [40/50] | Train Loss: 0.8432 | Val Loss: 1.1427 | Val Dice: 0.6545
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [41/50] | Train Loss: 0.8494 | Val Loss: 1.1389 | Val Dice: 0.6605
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [42/50] | Train Loss: 0.8288 | Val Loss: 1.1398 | Val Dice: 0.6598
+Early stop counter: 1/10
+Epoch [43/50] | Train Loss: 0.8180 | Val Loss: 1.1400 | Val Dice: 0.6630
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [44/50] | Train Loss: 0.8142 | Val Loss: 1.1396 | Val Dice: 0.6633
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [45/50] | Train Loss: 0.8052 | Val Loss: 1.1400 | Val Dice: 0.6638
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [46/50] | Train Loss: 0.7973 | Val Loss: 1.1400 | Val Dice: 0.6643
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [47/50] | Train Loss: 0.7895 | Val Loss: 1.1424 | Val Dice: 0.6650
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [48/50] | Train Loss: 0.7686 | Val Loss: 1.1398 | Val Dice: 0.6718
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [49/50] | Train Loss: 0.7613 | Val Loss: 1.1347 | Val Dice: 0.6762
+Best model updated and saved at info/models/Linknet_8_shots.pth
+Epoch [50/50] | Train Loss: 0.8229 | Val Loss: 1.1340 | Val Dice: 0.6793
+Best model updated and saved at info/models/Linknet_8_shots.pth

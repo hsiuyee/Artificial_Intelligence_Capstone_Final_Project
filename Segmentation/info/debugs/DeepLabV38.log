@@ -2,3 +2,29 @@
   check_for_updates()
 /home/jimmywu/homework/AI_capstone/Final_project/.venv/lib/python3.9/site-packages/torch/cuda/__init__.py:174: UserWarning: CUDA initialization: The NVIDIA driver on your system is too old (found version 11040). Please update your GPU driver by downloading and installing a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pytorch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered internally at /pytorch/c10/cuda/CUDAFunctions.cpp:109.)
   return torch._C._cuda_getDeviceCount() > 0
+Total positive images: 156
+Total negative images: 0
+Selected 4 positive and 0 negative for k-shot
+Epoch [1/50] | Train Loss: 5.4420 | Val Loss: 1.1601 | Val Dice: 0.6939
+Best model updated and saved at info/models/DeepLabV3_8_shots.pth
+Epoch [2/50] | Train Loss: 2.7751 | Val Loss: 1.1540 | Val Dice: 0.6936
+Early stop counter: 1/10
+Epoch [3/50] | Train Loss: 1.8923 | Val Loss: 1.1486 | Val Dice: 0.6929
+Early stop counter: 2/10
+Epoch [4/50] | Train Loss: 1.2190 | Val Loss: 1.1612 | Val Dice: 0.6904
+Early stop counter: 3/10
+Epoch [5/50] | Train Loss: 1.0998 | Val Loss: 1.1947 | Val Dice: 0.6898
+Early stop counter: 4/10
+Epoch [6/50] | Train Loss: 0.9046 | Val Loss: 1.2378 | Val Dice: 0.6881
+Early stop counter: 5/10
+Epoch [7/50] | Train Loss: 0.8173 | Val Loss: 1.2648 | Val Dice: 0.6772
+Early stop counter: 6/10
+Epoch [8/50] | Train Loss: 0.6874 | Val Loss: 1.2971 | Val Dice: 0.6696
+Early stop counter: 7/10
+Epoch [9/50] | Train Loss: 0.6096 | Val Loss: 1.3375 | Val Dice: 0.6630
+Early stop counter: 8/10
+Epoch [10/50] | Train Loss: 0.6975 | Val Loss: 1.3797 | Val Dice: 0.6560
+Early stop counter: 9/10
+Epoch [11/50] | Train Loss: 0.6646 | Val Loss: 1.4190 | Val Dice: 0.6506
+Early stop counter: 10/10
+Early stopping triggered at epoch 11
